@@ -5,13 +5,15 @@ One-page site for Adroit F. (Adroit Commerce): small Shopify fixes, done on a co
 Live at https://adroit-commerce.github.io once GitHub Pages is switched on.
 
 ## Files
-- `index.html`: the whole page (HTML and CSS in one file, no JavaScript, no outside fonts or images).
+- `index.html`: the whole page (HTML and CSS in one file, no JavaScript, no outside fonts).
 - `favicon.svg`: the AC monogram used as the browser tab icon.
-- `samples/`: two 1-page sample reports. Every store and number in them is made up.
+- `shot-*.jpg`: one screenshot for each spec project, shown on the page.
+- `og-card.jpg`: the preview picture shown when the link is shared.
+- `01-sample-shopify-tracking-audit.pdf` and `02-sample-gmc-precheck-audit.pdf`: two 1-page sample reports. Every store and number in them is made up.
 
 ## Update
 - Contact button: edit the `mailto:` address in the `#contact` section.
-- Online hours: the table is correct until mid-March 2027, when the clocks change. Update it then.
+- Online hours: the table is correct until the clocks change in spring 2027 (March for the US and UK, April for Sydney). Update it then.
 
 ## Publish
 1. Create a public repository named `adroit-commerce.github.io` under the `adroit-commerce` account.
